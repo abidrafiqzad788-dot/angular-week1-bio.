@@ -1,0 +1,15 @@
+<section class="skills-page">
+  <p class="eyebrow">Technical Competencies</p>
+  <h2>{{ professionalTitle }}</h2>
+  <p class="intro">
+    {{ name }} is building a practical web development toolkit through structured projects,
+    hands-on experimentation, and consistent improvement.
+  </p>
+  <p class="bio">{{ bio }}</p>
+
+  <div class="skills-grid">
+    <div class="skill-chip" *ngFor="let skill of skills">
+      {{ skill }}
+    </div>
+  </div>
+</section>

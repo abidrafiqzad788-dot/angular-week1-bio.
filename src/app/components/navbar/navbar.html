@@ -1,0 +1,31 @@
+<header class="navbar">
+  <div class="brand-block">
+    <p class="eyebrow">CC205377</p>
+    <h1>Abid Rafiqzad</h1>
+    <p class="subtitle">Digital Professional Bio Site</p>
+  </div>
+
+  <nav class="nav-links" aria-label="Primary navigation">
+    <button
+      type="button"
+      [class.active]="activePage === 'home'"
+      (click)="navigate('home')"
+    >
+      Home
+    </button>
+    <button
+      type="button"
+      [class.active]="activePage === 'skills'"
+      (click)="navigate('skills')"
+    >
+      Skills
+    </button>
+    <button
+      type="button"
+      [class.active]="activePage === 'contact'"
+      (click)="navigate('contact')"
+    >
+      Contact
+    </button>
+  </nav>
+</header>

@@ -1,0 +1,48 @@
+<section class="contact-page">
+  <div class="contact-copy">
+    <p class="eyebrow">Get In Touch</p>
+    <h2>Contact Abid Rafiqzad</h2>
+    <p>
+      This contact form demonstrates Angular two-way binding with <code>[(ngModel)]</code>,
+      event binding on submit, and a disabled button state until all fields are completed.
+    </p>
+
+    <div class="status-card" *ngIf="submitted">
+      <h3>Message Ready</h3>
+      <p>Thank you, {{ fullName }}. Your message has been captured successfully.</p>
+      <p>Email: {{ email }}</p>
+      <p>Message: {{ message }}</p>
+    </div>
+  </div>
+
+  <form class="contact-form" (ngSubmit)="submitForm()">
+    <label for="fullName">Name</label>
+    <input
+      id="fullName"
+      name="fullName"
+      type="text"
+      [(ngModel)]="fullName"
+      placeholder="Enter your name"
+    />
+
+    <label for="email">Email</label>
+    <input
+      id="email"
+      name="email"
+      type="email"
+      [(ngModel)]="email"
+      placeholder="Enter your email"
+    />
+
+    <label for="message">Message</label>
+    <textarea
+      id="message"
+      name="message"
+      rows="6"
+      [(ngModel)]="message"
+      placeholder="Write your message"
+    ></textarea>
+
+    <button type="submit" [disabled]="isFormInvalid">Send Message</button>
+  </form>
+</section>

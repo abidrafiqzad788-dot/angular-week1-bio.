@@ -1,0 +1,33 @@
+.project-card {
+  padding: 1.4rem;
+  border-radius: 1.2rem;
+  background: linear-gradient(180deg, #ffffff, #eef5f8);
+  border: 1px solid rgba(23, 56, 75, 0.1);
+  box-shadow: 0 12px 32px rgba(23, 56, 75, 0.08);
+}
+
+.project-card h3 {
+  margin: 0.35rem 0 0.75rem;
+  color: #17384b;
+}
+
+.project-card p {
+  margin: 0;
+  color: #476172;
+  line-height: 1.6;
+}
+
+.project-card span,
+.label {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #b55d32;
+  font-weight: 700;
+}
+
+.label {
+  margin-top: 0;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}

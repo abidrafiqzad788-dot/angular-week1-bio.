@@ -1,0 +1,52 @@
+.skills-page {
+  padding: 2rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(23, 56, 75, 0.08);
+  box-shadow: 0 20px 50px rgba(23, 56, 75, 0.08);
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12rem;
+  color: #5a7482;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.skills-page h2 {
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  color: #143348;
+}
+
+.intro,
+.bio {
+  color: #445f70;
+  line-height: 1.75;
+  max-width: 760px;
+}
+
+.skills-grid {
+  margin-top: 1.6rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+.skill-chip {
+  padding: 1rem 1.1rem;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #17384b, #2f5b72);
+  color: #f7fafb;
+  font-weight: 600;
+  box-shadow: 0 14px 30px rgba(23, 56, 75, 0.14);
+}
+
+@media (max-width: 768px) {
+  .skills-page {
+    padding: 1.35rem;
+    border-radius: 1.4rem;
+  }
+}

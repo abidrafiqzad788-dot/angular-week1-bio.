@@ -1,0 +1,32 @@
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Professional Summary</p>
+    <h2>{{ name }}</h2>
+    <h3>{{ title }}</h3>
+    <p class="lead">{{ bio }}</p>
+
+    <ul class="highlights">
+      <li *ngFor="let highlight of highlights">{{ highlight }}</li>
+    </ul>
+  </div>
+
+  <div class="hero-visual">
+    <img [src]="profileImage" [alt]="name + ' profile illustration'" />
+  </div>
+</section>
+
+<section class="projects">
+  <div class="section-heading">
+    <p class="eyebrow">Reusable Child Component</p>
+    <h2>Featured Projects</h2>
+  </div>
+
+  <div class="project-grid">
+    <app-project-card
+      *ngFor="let project of projects"
+      [title]="project.title"
+      [summary]="project.summary"
+      [tech]="project.tech"
+    ></app-project-card>
+  </div>
+</section>

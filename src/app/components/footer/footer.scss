@@ -1,0 +1,22 @@
+.site-footer {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto 1rem;
+  padding: 1rem 1.5rem;
+  border-radius: 1.25rem;
+  background: #17384b;
+  color: #f4f8fa;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    width: min(100%, calc(100% - 1.25rem));
+  }
+}
